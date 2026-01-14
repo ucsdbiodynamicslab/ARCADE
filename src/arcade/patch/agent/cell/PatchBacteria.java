@@ -51,10 +51,10 @@ public abstract class PatchBacteria implements Cell {
     final int id;
 
     /** Cell parent ID. */
-    final int parent;
+    protected final int parent;
 
     /** Cell population index. */
-    final int pop;
+    protected final int pop;
 
     /** Maximum number of cells from its population allowed in a {@link Location}. */
     final int maxDensity;
@@ -69,16 +69,16 @@ public abstract class PatchBacteria implements Cell {
     int divisions;
 
     /** Cell volume [um<sup>3</sup>]. */
-    double volume;
+    protected double volume;
 
     /** Cell height [um]. */
-    double height;
+    protected double height;
 
     /** Critical volume for cell [um<sup>3</sup>]. */
-    final double criticalVolume;
+    protected final double criticalVolume;
 
     /** Critical height for cell [um]. */
-    final double criticalHeight;
+    protected final double criticalHeight;
 
     /** Cell state change flag. */
     protected Flag flag;
